@@ -1,0 +1,9 @@
+# AI Summary: Human-readable grid/config for VBMC fits; now includes rho_list for running both ρ values.
+# Used by docs/tools (not required by SLURM script). Keeping rho_a for single-run examples.
+subjects: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]
+repeats_per_subject: 20
+rho_list: [1.0, 1.3333333333]   # New: both ρ values to run at scale
+rho_a: 1.3333333333             # Legacy/single-run convenience
+data_path: ./bav_data.mat
+outdir: ./results
+base_seed: 1729
